@@ -5,6 +5,9 @@ A high-performance limit order book engine modeled after real exchange matching 
 Built from scratch in C++ with a live React dashboard.
 
 ![Dashboard](docs/dashboard.png)
+## System Architecture
+
+![Architecture](docs/order_book_architecture.svg)
 
 ## Architecture
 ```
