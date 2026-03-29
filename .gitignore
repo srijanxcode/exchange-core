@@ -1,0 +1,6 @@
+build/
+dashboard/node_modules/
+dashboard/build/
+*.o
+*.out
+.DS_Store
